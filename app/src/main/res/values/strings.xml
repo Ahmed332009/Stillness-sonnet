@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stillness</string>
+    <string name="accessibility_description">Stillness uses this service only to see which app is in the foreground so it can apply your blocking rules. In the optional experimental short-form mode it also reads view IDs and labels to detect a Shorts/Reels feed. Nothing is stored beyond your rules and block history, and nothing ever leaves your device — the app has no internet permission.</string>
+</resources>
